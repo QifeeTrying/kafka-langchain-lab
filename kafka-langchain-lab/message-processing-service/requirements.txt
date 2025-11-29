@@ -1,0 +1,19 @@
+# Сумісні версії без проблем з proxies
+fastapi==0.115.6
+uvicorn[standard]==0.27.0
+pydantic==2.12.3
+pydantic-settings==2.11.0
+kafka-python==2.0.2
+
+# LangChain 1.0 - повністю переписаний, без legacy проблем
+langchain==1.0.3
+langchain-openai==1.0.1
+langchain-anthropic==1.0.1
+
+# OpenAI 2.x - повністю сумісний з новим HTTPX
+openai==2.4.0
+
+anthropic==0.72.0
+pymongo==4.6.1
+motor==3.3.2
+python-dotenv==1.0.0
